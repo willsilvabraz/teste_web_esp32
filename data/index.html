@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ESP32 WebServer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Olá do ESP32!!!</h1>
+  <p>Status: <span id="status">Carregando...</span></p>
+
+  <script>
+    async function carregarStatus() {
+      const resp = await fetch('/status');
+      const data = await resp.json();
+      document.getElementById('status').textContent = `Uptime: ${data.uptime_ms} ms`;
+    }
+    carregarStatus();
+    setInterval(carregarStatus, 2000);
+  </script>
+</body>
+</html>

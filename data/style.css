@@ -1,0 +1,60 @@
+/* style.css */
+
+/* Configurações gerais */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #0078ff, #00c6ff);
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Título principal */
+h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Texto de status */
+p {
+  font-size: 1.2em;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Span do status */
+#status {
+  font-weight: bold;
+  color: #ffe066;
+}
+
+/* Animação de brilho no status */
+@keyframes pulse {
+  0% { color: #ffe066; }
+  50% { color: #fff; }
+  100% { color: #ffe066; }
+}
+
+#status {
+  animation: pulse 2s infinite;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.6em;
+  }
+  p {
+    font-size: 1em;
+  }
+}
